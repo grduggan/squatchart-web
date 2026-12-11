@@ -24,6 +24,17 @@ export default {
       });
     }
 
+    // Fast edge caching for holiday pendant media assets
+    if (url.pathname.startsWith("/assets/")) {
+      const headers = new Headers(assetResponse.headers);
+      headers.set("Cache-Control", "public, max-age=86400, stale-while-revalidate=604800");
+      return new Response(assetResponse.body, {
+        status: assetResponse.status,
+        statusText: assetResponse.statusText,
+        headers,
+      });
+    }
+
     return assetResponse;
   },
 };
