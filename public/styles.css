@@ -1,6 +1,11 @@
 :root {
   --bg: #ffffff;
   --bg-stone: #f7f5f0;
+  --brand-brown: #241911;
+  --brand-brown-deep: #1a120c;
+  --gold: #d2ae66;
+  --gold-bright: #ebd090;
+  --ivory: #f6f1e8;
   --ink: #111111;
   --ink-soft: #3a3936;
   --muted: #66635c;
@@ -49,25 +54,21 @@ a {
   padding: 0 1.35rem;
 }
 
-/* Header — Crisp White PNW Gallery Bar with Wide Full-Shoulder Squatch */
+/* Header — Compact Deep Rich Espresso-Brown Bar Hugging the Logo (Zero Nav Clutter) */
 .site-header {
   position: sticky;
   top: 0;
   z-index: 40;
-  background: rgba(255, 255, 255, 0.96);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border-bottom: 1px solid var(--border);
+  background: var(--brand-brown);
+  border-bottom: 1px solid rgba(210, 174, 102, 0.28);
 }
 
 .header-inner {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  min-height: 74px;
-  padding-top: 0.45rem;
-  padding-bottom: 0.45rem;
+  justify-content: center;
+  padding-top: 0.42rem;
+  padding-bottom: 0.42rem;
 }
 
 .brand {
@@ -93,8 +94,8 @@ a {
 }
 
 .brand-wordmark {
-  width: 158px;
-  max-width: 44vw;
+  width: 162px;
+  max-width: 56vw;
   height: auto;
 }
 
@@ -103,30 +104,7 @@ a {
   font-size: 0.62rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--pine);
-}
-
-.site-nav {
-  display: flex;
-  align-items: center;
-  gap: 1.15rem;
-  flex-wrap: wrap;
-  justify-content: flex-end;
-}
-
-.site-nav a {
-  text-decoration: none;
-  font-size: 0.82rem;
-  font-weight: 400;
-  letter-spacing: 0.03em;
-  color: var(--ink-soft);
-  padding: 0.25rem 0;
-  transition: color 0.18s ease;
-}
-
-.site-nav a:hover,
-.site-nav a:focus-visible {
-  color: var(--pine);
+  color: var(--gold-bright);
 }
 
 /* Typography */
@@ -206,7 +184,16 @@ h3 {
   background: #ffffff;
 }
 
-/* 1. FULL-BLEED MACRO PENDANT HERO */
+.diamond-rule-gold::before,
+.diamond-rule-gold::after {
+  background: rgba(210, 174, 102, 0.62);
+}
+
+.diamond-rule-gold span {
+  background: var(--gold-bright);
+}
+
+/* 1. FULL-BLEED CANDLELIT LOOPING VIDEO HERO */
 .hero-media {
   position: relative;
   width: 100%;
@@ -215,16 +202,17 @@ h3 {
   align-items: center;
   justify-content: center;
   overflow: hidden;
-  background: #171512;
+  background: #17120e;
 }
 
-.hero-media > img {
+.hero-media > img,
+.hero-video {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 52%;
+  object-position: center 50%;
 }
 
 .hero-scrim {
@@ -232,9 +220,9 @@ h3 {
   inset: 0;
   background: linear-gradient(
     180deg,
-    rgba(14, 13, 11, 0.34) 0%,
-    rgba(14, 13, 11, 0.52) 52%,
-    rgba(14, 13, 11, 0.68) 100%
+    rgba(24, 16, 10, 0.34) 0%,
+    rgba(24, 16, 10, 0.48) 52%,
+    rgba(24, 16, 10, 0.66) 100%
   );
 }
 
@@ -530,7 +518,7 @@ h3 {
   display: none;
 }
 
-/* 4. Meet the Artist — Full Unrestrained Width Black Squatch on Pure White */
+/* 4. Meet the Artist — Rich Deep Espresso-Brown Emblem Card on Crisp Pure White Page */
 .artist-box {
   display: grid;
   grid-template-columns: 1fr;
@@ -540,18 +528,21 @@ h3 {
 
 .artist-emblem {
   text-align: center;
-  padding: 1.5rem 1rem;
+  padding: 2.25rem 1.5rem;
+  background: radial-gradient(circle at 50% 24%, rgba(210, 174, 102, 0.14), transparent 64%), var(--brand-brown);
+  border: 1px solid rgba(210, 174, 102, 0.32);
+  border-radius: 4px;
 }
 
 /* Generous unrestrained width so full shoulders, arms, and iconic hands are 100% clear! */
 .artist-squatch {
-  width: 192px;
+  width: 184px;
   height: auto;
-  margin: 0 auto 1.1rem;
+  margin: 0 auto 1.15rem;
 }
 
 .artist-wm {
-  width: min(260px, 78%);
+  width: min(250px, 78%);
   height: auto;
   margin: 0 auto 0.25rem;
 }
@@ -561,7 +552,7 @@ h3 {
   font-family: "Cormorant Garamond", Georgia, serif;
   font-size: 1.55rem;
   font-weight: 600;
-  color: var(--ink);
+  color: var(--ivory);
 }
 
 .artist-loc {
@@ -570,7 +561,7 @@ h3 {
   font-size: 0.68rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--pine);
+  color: var(--gold-bright);
 }
 
 .artist-copy p {
@@ -724,14 +715,28 @@ h3 {
   color: var(--cedar) !important;
 }
 
-/* 8. Direct Retail Contact */
+/* 8. Direct Retail Contact — Rich Deep Espresso-Brown Brand Band */
+.section-brown {
+  background: radial-gradient(circle at 50% 18%, rgba(210, 174, 102, 0.12), transparent 58%), var(--brand-brown);
+  color: var(--ivory);
+  border-top: 1px solid rgba(210, 174, 102, 0.28);
+}
+
+.section-brown .section-label {
+  color: var(--gold-bright);
+}
+
+.section-brown h2 {
+  color: var(--ivory);
+}
+
 .contact-card {
   max-width: 680px;
   text-align: center;
 }
 
 .contact-emblem {
-  width: 112px;
+  width: 118px;
   height: auto;
   margin: 0 auto 0.85rem;
 }
@@ -743,7 +748,7 @@ h3 {
 }
 
 .contact-lead {
-  color: var(--muted);
+  color: #d6cec1;
   margin: 0 auto 1.75rem;
   max-width: 54ch;
   font-size: 0.98rem;
@@ -773,37 +778,39 @@ h3 {
   transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
 }
 
-.btn-primary {
-  background: var(--ink);
-  color: #ffffff;
+.btn-gold {
+  background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+  color: #18120c;
+  font-weight: 600;
 }
 
-.btn-primary:hover {
-  background: var(--pine);
+.btn-gold:hover {
+  filter: brightness(1.06);
 }
 
-.btn-outline {
+.btn-outline-light {
   background: transparent;
-  color: var(--ink);
-  border-color: var(--border-dark);
+  color: var(--ivory);
+  border-color: rgba(210, 174, 102, 0.55);
 }
 
-.btn-outline:hover {
-  border-color: var(--ink);
+.btn-outline-light:hover {
+  border-color: var(--gold-bright);
+  background: rgba(210, 174, 102, 0.1);
 }
 
 .copy-status {
   min-height: 1.4em;
   margin: 0.85rem 0 0;
   font-size: 0.84rem;
-  color: var(--pine);
+  color: var(--gold-bright);
 }
 
-/* Footer */
+/* Footer — Matching Deep Rich Espresso-Brown */
 .site-footer {
-  padding: 2rem 0 2.75rem;
-  border-top: 1px solid var(--border);
-  background: var(--bg);
+  padding: 1.85rem 0 2.4rem;
+  border-top: 1px solid rgba(210, 174, 102, 0.22);
+  background: var(--brand-brown-deep);
 }
 
 .footer-inner {
@@ -812,7 +819,7 @@ h3 {
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  color: var(--muted);
+  color: #c8bfb2;
   font-size: 0.84rem;
 }
 
@@ -823,12 +830,12 @@ h3 {
 }
 
 .footer-brand img {
-  width: 44px;
+  width: 46px;
   height: auto;
 }
 
 .footer-brand strong {
-  color: var(--ink);
+  color: var(--ivory);
   font-weight: 600;
 }
 
@@ -841,7 +848,7 @@ h3 {
 
 .footer-links a {
   text-decoration: none;
-  color: var(--pine);
+  color: var(--gold-bright);
   font-weight: 500;
 }
 
