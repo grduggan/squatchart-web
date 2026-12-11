@@ -4,9 +4,9 @@
   --wood: #4c2e16;
   --wood-warm: #5c391e;
   --wood-deep: #3d2411;
-  /* Deeper espresso-brown reserved strictly for the Header & Footer caps */
-  --espresso: #21160f;
-  --espresso-deep: #170f0a;
+  /* Dark silvery-black-brown (Iteration 1 signature obsidian-bark tone!) for Header & Tall Footer behind Squatch */
+  --espresso: #151412;
+  --espresso-deep: #10100e;
   --gold: #d9b671;
   --gold-bright: #f0d594;
   --ivory: #faf6ee;
@@ -813,54 +813,119 @@ h3 {
   color: var(--pine);
 }
 
-/* Deeper Espresso-Brown Footer */
+/* Tall Dark Silvery-Black-Brown Studio Footer w/ Subtle Dark Woodgrain Texture */
 .site-footer {
-  padding: 1.85rem 0 2.4rem;
-  border-top: 1px solid rgba(217, 182, 113, 0.24);
-  background: var(--espresso-deep);
+  padding: 4.25rem 0 2.25rem;
+  border-top: 1px solid rgba(217, 182, 113, 0.28);
+  color: #c9c4bc;
+  background:
+    repeating-linear-gradient(
+      92deg,
+      rgba(255, 255, 255, 0.014) 0px,
+      rgba(255, 255, 255, 0.014) 2px,
+      transparent 2px,
+      transparent 14px
+    ),
+    radial-gradient(ellipse at 18% 24%, rgba(164, 154, 138, 0.1), transparent 56%),
+    radial-gradient(ellipse at 84% 78%, rgba(217, 182, 113, 0.07), transparent 54%),
+    linear-gradient(180deg, #171614 0%, #111110 55%, #0c0c0b 100%);
 }
 
-.footer-inner {
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.75rem;
+  padding-bottom: 3rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-brand-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1.4rem;
+}
+
+/* Full-body Squatch showing head to toe at generous unrestrained width! */
+.footer-squatch-full {
+  width: 142px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.footer-brand-meta {
+  max-width: 34ch;
+}
+
+.footer-wm {
+  width: min(230px, 72vw);
+  height: auto;
+  margin: 0 auto 0.2rem;
+}
+
+.footer-brand-col .diamond-rule-left {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.footer-tagline {
+  margin: 0 0 0.75rem;
+  font-size: 0.9rem;
+  color: #bcb7ae;
+  line-height: 1.6;
+}
+
+.footer-artist {
+  margin: 0;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.32rem;
+  font-weight: 600;
+  color: var(--ivory);
+}
+
+.footer-heading {
+  margin: 0 0 0.95rem;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--gold-bright);
+}
+
+.footer-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  font-size: 0.9rem;
+}
+
+.footer-list a {
+  text-decoration: none;
+  color: #ddd8cf;
+  transition: color 0.16s ease;
+}
+
+.footer-list a:hover {
+  color: var(--gold-bright);
+}
+
+.footer-bottom {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
-  color: #c8bfb2;
-  font-size: 0.84rem;
+  gap: 0.75rem;
+  padding-top: 1.5rem;
+  font-size: 0.78rem;
+  color: #8f8a82;
 }
 
-.footer-brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.7rem;
-}
-
-.footer-brand img {
-  width: 46px;
-  height: auto;
-}
-
-.footer-brand strong {
-  color: var(--ivory);
-  font-weight: 600;
-}
-
-.footer-links {
+.footer-bottom p {
   margin: 0;
-  display: inline-flex;
-  gap: 0.55rem;
-  align-items: center;
-}
-
-.footer-links a {
-  text-decoration: none;
-  color: var(--gold-bright);
-  font-weight: 500;
-}
-
-.footer-links a:hover {
-  text-decoration: underline;
 }
 
 /* Lightbox */
@@ -1006,6 +1071,29 @@ h3 {
   .care-grid {
     grid-template-columns: 0.92fr 1.08fr;
     gap: 3.5rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.55fr 0.72fr 0.78fr;
+    gap: 3rem;
+    align-items: center;
+  }
+
+  .footer-brand-col {
+    flex-direction: row;
+    align-items: center;
+    text-align: left;
+    gap: 1.75rem;
+  }
+
+  .footer-wm {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .footer-brand-col .diamond-rule-left {
+    margin-left: 0;
+    margin-right: auto;
   }
 }
 
