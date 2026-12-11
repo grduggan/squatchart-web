@@ -3,7 +3,7 @@
   "title": "SquatchArt",
   "worker_name": "wf-squatchart",
   "preview_url": "https://wf-squatchart.unclesquatch.workers.dev",
-  "production_domain": null,
-  "hard_gate_2_approved": false,
+  "production_domain": "squatchart.com",
+  "hard_gate_2_approved": true,
   "created_utc": "2026-12-11"
 }
