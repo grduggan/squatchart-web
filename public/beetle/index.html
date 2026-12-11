@@ -34,7 +34,7 @@
       <div class="wrap hero-grid">
         <div class="hero-media">
           <button type="button" class="hero-img-btn" data-lightbox-group="gallery" data-lightbox-index="0" aria-label="Open hero photo in fullscreen viewer">
-            <img src="/beetle/media/gallery/01-hero-outdoor-front34.webp" alt="1969 Red Patina Volkswagen Beetle exterior front three-quarter view outdoors" fetchpriority="high" width="1600" height="900">
+            <img src="/beetle/media/gallery/thumbs/01-hero-mobile.webp" data-full="/beetle/media/gallery/01-hero-outdoor-front34.webp" alt="1969 Red Patina Volkswagen Beetle exterior front three-quarter view outdoors" fetchpriority="high" decoding="async" width="960" height="540">
             <span class="zoom-pill">Tap to zoom · 20 photos</span>
           </button>
         </div>
@@ -86,10 +86,13 @@
 
         <div class="video-grid">
           <article class="video-card">
-            <video controls playsinline preload="metadata" poster="/beetle/media/video/startup-and-idle-poster.webp">
-              <source src="/beetle/media/video/startup-and-idle.mp4" type="video/mp4">
-              Your browser does not support embedded video playback.
-            </video>
+            <div class="video-shell" data-video-src="/beetle/media/video/startup-and-idle.mp4" data-video-poster="/beetle/media/video/startup-and-idle-poster.jpg">
+              <button type="button" class="video-cover-btn" aria-label="Play Startup and Dual-Carb Idle video">
+                <img src="/beetle/media/video/startup-and-idle-poster.jpg" alt="1969 VW Beetle parked in driveway ready for startup and dual-carb idle video" width="960" height="540" decoding="async">
+                <span class="play-badge" aria-hidden="true"><span class="play-tri"></span></span>
+                <span class="video-dur">0:25 · Sound On</span>
+              </button>
+            </div>
             <div class="video-meta">
               <h3>Startup &amp; Dual-Carb Idle</h3>
               <p>Fires right up cleanly on the starter and settles into a steady air-cooled idle with zero knock or smoke.</p>
@@ -97,10 +100,13 @@
           </article>
 
           <article class="video-card">
-            <video controls playsinline preload="metadata" poster="/beetle/media/video/driving-and-parking-poster.webp">
-              <source src="/beetle/media/video/driving-and-parking.mp4" type="video/mp4">
-              Your browser does not support embedded video playback.
-            </video>
+            <div class="video-shell" data-video-src="/beetle/media/video/driving-and-parking.mp4" data-video-poster="/beetle/media/video/driving-and-parking-poster.jpg">
+              <button type="button" class="video-cover-btn" aria-label="Play Neighborhood Cruise and Pull-In video">
+                <img src="/beetle/media/video/driving-and-parking-poster.jpg" alt="1969 VW Beetle driving up driveway in neighborhood cruise video" width="960" height="540" decoding="async">
+                <span class="play-badge" aria-hidden="true"><span class="play-tri"></span></span>
+                <span class="video-dur">0:21 · Driving Proof</span>
+              </button>
+            </div>
             <div class="video-meta">
               <h3>Neighborhood Cruise &amp; Pull-In</h3>
               <p>Cruises smoothly down the street, turns cleanly on stock ride-height suspension, and pulls straight into the driveway.</p>
@@ -129,140 +135,140 @@
         <div class="photo-grid" id="photoGrid">
           <figure class="photo-card" data-category="exterior">
             <button type="button" data-lightbox-group="gallery" data-lightbox-index="0">
-              <img src="/beetle/media/gallery/01-hero-outdoor-front34.webp" alt="Outdoor front passenger three-quarter view of 1969 VW Beetle" loading="lazy" width="1600" height="900">
+              <img src="/beetle/media/gallery/thumbs/01-hero-outdoor-front34.webp" data-full="/beetle/media/gallery/01-hero-outdoor-front34.webp" decoding="async" alt="Outdoor front passenger three-quarter view of 1969 VW Beetle" loading="lazy" width="1600" height="900">
             </button>
             <figcaption>Outdoor daylight hero &mdash; authentic sun-faded red patina &amp; chrome hubcaps</figcaption>
           </figure>
 
           <figure class="photo-card" data-category="exterior">
             <button type="button" data-lightbox-group="gallery" data-lightbox-index="1">
-              <img src="/beetle/media/gallery/02-outdoor-side-passenger.webp" alt="Outdoor passenger side profile of 1969 VW Beetle" loading="lazy" width="1600" height="900">
+              <img src="/beetle/media/gallery/thumbs/02-outdoor-side-passenger.webp" data-full="/beetle/media/gallery/02-outdoor-side-passenger.webp" decoding="async" alt="Outdoor passenger side profile of 1969 VW Beetle" loading="lazy" width="1600" height="900">
             </button>
             <figcaption>Passenger profile &mdash; clean body lines, stock ride height &amp; Smoothy wheels</figcaption>
           </figure>
 
           <figure class="photo-card" data-category="exterior">
             <button type="button" data-lightbox-group="gallery" data-lightbox-index="2">
-              <img src="/beetle/media/gallery/03-outdoor-rear34-driver.webp" alt="Outdoor driver rear three-quarter view parked in driveway" loading="lazy" width="1600" height="900">
+              <img src="/beetle/media/gallery/thumbs/03-outdoor-rear34-driver.webp" data-full="/beetle/media/gallery/03-outdoor-rear34-driver.webp" decoding="async" alt="Outdoor driver rear three-quarter view parked in driveway" loading="lazy" width="1600" height="900">
             </button>
             <figcaption>Driver rear three-quarter &mdash; straight body panels &amp; clean glass</figcaption>
           </figure>
 
           <figure class="photo-card" data-category="exterior">
             <button type="button" data-lightbox-group="gallery" data-lightbox-index="3">
-              <img src="/beetle/media/gallery/04-outdoor-street-front34.webp" alt="1969 VW Beetle driving on residential street" loading="lazy" width="1600" height="900">
+              <img src="/beetle/media/gallery/thumbs/04-outdoor-street-front34.webp" data-full="/beetle/media/gallery/04-outdoor-street-front34.webp" decoding="async" alt="1969 VW Beetle driving on residential street" loading="lazy" width="1600" height="900">
             </button>
             <figcaption>In motion on the street &mdash; tracks straight on 165-55-15 tires</figcaption>
           </figure>
 
           <figure class="photo-card" data-category="exterior">
             <button type="button" data-lightbox-group="gallery" data-lightbox-index="4">
-              <img src="/beetle/media/gallery/05-outdoor-rear-collector-plate.webp" alt="Outdoor rear three-quarter view with dual chrome peashooter tailpipes and blurred WA Collector plate" loading="lazy" width="1600" height="900">
+              <img src="/beetle/media/gallery/thumbs/05-outdoor-rear-collector-plate.webp" data-full="/beetle/media/gallery/05-outdoor-rear-collector-plate.webp" decoding="async" alt="Outdoor rear three-quarter view with dual chrome peashooter tailpipes and blurred WA Collector plate" loading="lazy" width="1600" height="900">
             </button>
             <figcaption>Rear three-quarter &mdash; dual chrome peashooter exhaust &amp; WA Collector plate</figcaption>
           </figure>
 
           <figure class="photo-card" data-category="exterior">
             <button type="button" data-lightbox-group="gallery" data-lightbox-index="5">
-              <img src="/beetle/media/gallery/06-front-patina-halogen.webp" alt="Straight-on front view showing hood patina, chrome bumper, and Halogen H4 headlights" loading="lazy" width="1600" height="1200">
+              <img src="/beetle/media/gallery/thumbs/06-front-patina-halogen.webp" data-full="/beetle/media/gallery/06-front-patina-halogen.webp" decoding="async" alt="Straight-on front view showing hood patina, chrome bumper, and Halogen H4 headlights" loading="lazy" width="1600" height="1200">
             </button>
             <figcaption>Front view &mdash; Halogen H4 headlight conversion &amp; honest hood patina</figcaption>
           </figure>
 
           <figure class="photo-card" data-category="engine">
             <button type="button" data-lightbox-group="gallery" data-lightbox-index="6">
-              <img src="/beetle/media/gallery/07-engine-bay-dual-carbs.webp" alt="Clean air-cooled engine bay with Dual 40mm carburetors, 55-amp alternator, Bosch Blue Coil, and 034 distributor" loading="lazy" width="1200" height="1600">
+              <img src="/beetle/media/gallery/thumbs/07-engine-bay-dual-carbs.webp" data-full="/beetle/media/gallery/07-engine-bay-dual-carbs.webp" decoding="async" alt="Clean air-cooled engine bay with Dual 40mm carburetors, 55-amp alternator, Bosch Blue Coil, and 034 distributor" loading="lazy" width="1200" height="1600">
             </button>
             <figcaption>Engine bay &mdash; Dual 40mm carbs, 55A alternator, Bosch Blue Coil, 034 distributor</figcaption>
           </figure>
 
           <figure class="photo-card" data-category="engine">
             <button type="button" data-lightbox-group="gallery" data-lightbox-index="7">
-              <img src="/beetle/media/gallery/08-engine-case-vw-brazil-as41.webp" alt="Close-up of genuine VW Brazil AS41 dual-relief engine case casting stamp 043 101 102 A" loading="lazy" width="1600" height="1200">
+              <img src="/beetle/media/gallery/thumbs/08-engine-case-vw-brazil-as41.webp" data-full="/beetle/media/gallery/08-engine-case-vw-brazil-as41.webp" decoding="async" alt="Close-up of genuine VW Brazil AS41 dual-relief engine case casting stamp 043 101 102 A" loading="lazy" width="1600" height="1200">
             </button>
             <figcaption>Genuine VW Brazil AS41 dual-relief OEM engine case (043 101 102 A)</figcaption>
           </figure>
 
           <figure class="photo-card" data-category="interior">
             <button type="button" data-lightbox-group="gallery" data-lightbox-index="8">
-              <img src="/beetle/media/gallery/09-interior-dash-painted-floors.webp" alt="Interior cockpit showing Grant steering wheel, red and black dash, rebuilt shifter, and freshly painted black floorboards" loading="lazy" width="1600" height="1200">
+              <img src="/beetle/media/gallery/thumbs/09-interior-dash-painted-floors.webp" data-full="/beetle/media/gallery/09-interior-dash-painted-floors.webp" decoding="async" alt="Interior cockpit showing Grant steering wheel, red and black dash, rebuilt shifter, and freshly painted black floorboards" loading="lazy" width="1600" height="1200">
             </button>
             <figcaption>Cockpit &mdash; freshly painted black floorboards, rebuilt shifter &amp; Grant wheel</figcaption>
           </figure>
 
           <figure class="photo-card" data-category="interior">
             <button type="button" data-lightbox-group="gallery" data-lightbox-index="9">
-              <img src="/beetle/media/gallery/10-odometer-vdo-54140.webp" alt="VDO 90 MPH speedometer showing 54,140 miles with red speaker grilles" loading="lazy" width="1200" height="1600">
+              <img src="/beetle/media/gallery/thumbs/10-odometer-vdo-54140.webp" data-full="/beetle/media/gallery/10-odometer-vdo-54140.webp" decoding="async" alt="VDO 90 MPH speedometer showing 54,140 miles with red speaker grilles" loading="lazy" width="1200" height="1600">
             </button>
             <figcaption>VDO 90 MPH speedometer showing 54,140 (~1,108 mi since shop work)</figcaption>
           </figure>
 
           <figure class="photo-card" data-category="interior">
             <button type="button" data-lightbox-group="gallery" data-lightbox-index="10">
-              <img src="/beetle/media/gallery/11-interior-seats.webp" alt="Clean grey tweed rear bench seat and front seat backs" loading="lazy" width="1200" height="1600">
+              <img src="/beetle/media/gallery/thumbs/11-interior-seats.webp" data-full="/beetle/media/gallery/11-interior-seats.webp" decoding="async" alt="Clean grey tweed rear bench seat and front seat backs" loading="lazy" width="1200" height="1600">
             </button>
             <figcaption>Clean grey tweed rear bench &amp; front seat upholstery</figcaption>
           </figure>
 
           <figure class="photo-card" data-category="interior">
             <button type="button" data-lightbox-group="gallery" data-lightbox-index="11">
-              <img src="/beetle/media/gallery/12-interior-door-panel.webp" alt="Crisp light-grey vinyl interior door panel and chrome hardware" loading="lazy" width="1200" height="1600">
+              <img src="/beetle/media/gallery/thumbs/12-interior-door-panel.webp" data-full="/beetle/media/gallery/12-interior-door-panel.webp" decoding="async" alt="Crisp light-grey vinyl interior door panel and chrome hardware" loading="lazy" width="1200" height="1600">
             </button>
             <figcaption>Crisp light-grey vinyl door cards &amp; clean window hardware</figcaption>
           </figure>
 
           <figure class="photo-card" data-category="interior">
             <button type="button" data-lightbox-group="gallery" data-lightbox-index="12">
-              <img src="/beetle/media/gallery/13-interior-headliner.webp" alt="Immaculate sag-free charcoal headliner inside cabin" loading="lazy" width="1200" height="1600">
+              <img src="/beetle/media/gallery/thumbs/13-interior-headliner.webp" data-full="/beetle/media/gallery/13-interior-headliner.webp" decoding="async" alt="Immaculate sag-free charcoal headliner inside cabin" loading="lazy" width="1200" height="1600">
             </button>
             <figcaption>Immaculate charcoal headliner &mdash; zero sagging or tears</figcaption>
           </figure>
 
           <figure class="photo-card" data-category="floors">
             <button type="button" data-lightbox-group="gallery" data-lightbox-index="13">
-              <img src="/beetle/media/gallery/14-floors-bare-before-paint.webp" alt="Bare original passenger floor pan and intact factory tar board before fresh black paint" loading="lazy" width="1200" height="1216">
+              <img src="/beetle/media/gallery/thumbs/14-floors-bare-before-paint.webp" data-full="/beetle/media/gallery/14-floors-bare-before-paint.webp" decoding="async" alt="Bare original passenger floor pan and intact factory tar board before fresh black paint" loading="lazy" width="1200" height="1216">
             </button>
             <figcaption>Bare-floor proof BEFORE black paint &mdash; rock-solid original metal &amp; tar board</figcaption>
           </figure>
 
           <figure class="photo-card" data-category="floors">
             <button type="button" data-lightbox-group="gallery" data-lightbox-index="14">
-              <img src="/beetle/media/gallery/15-underside-floor-pans.webp" alt="Underside of original ribbed floor pans showing solid rust-free steel" loading="lazy" width="1200" height="1600">
+              <img src="/beetle/media/gallery/thumbs/15-underside-floor-pans.webp" data-full="/beetle/media/gallery/15-underside-floor-pans.webp" decoding="async" alt="Underside of original ribbed floor pans showing solid rust-free steel" loading="lazy" width="1200" height="1600">
             </button>
             <figcaption>Underside proof &mdash; original factory ribbed floor pans with zero rust-through</figcaption>
           </figure>
 
           <figure class="photo-card" data-category="floors">
             <button type="button" data-lightbox-group="gallery" data-lightbox-index="15">
-              <img src="/beetle/media/gallery/16-underside-irs-suspension.webp" alt="Underside view of 1969 Independent Rear Suspension CV boot, axle, and heater duct" loading="lazy" width="1200" height="1600">
+              <img src="/beetle/media/gallery/thumbs/16-underside-irs-suspension.webp" data-full="/beetle/media/gallery/16-underside-irs-suspension.webp" decoding="async" alt="Underside view of 1969 Independent Rear Suspension CV boot, axle, and heater duct" loading="lazy" width="1200" height="1600">
             </button>
             <figcaption>1969 IRS rear suspension &mdash; intact CV boots, clean axles &amp; heater duct</figcaption>
           </figure>
 
           <figure class="photo-card" data-category="floors">
             <button type="button" data-lightbox-group="gallery" data-lightbox-index="16">
-              <img src="/beetle/media/gallery/17-brakes-new-nov2026.webp" alt="Brand-new November 2026 drum brake wheel cylinder, shoes, and springs" loading="lazy" width="1200" height="1600">
+              <img src="/beetle/media/gallery/thumbs/17-brakes-new-nov2026.webp" data-full="/beetle/media/gallery/17-brakes-new-nov2026.webp" decoding="async" alt="Brand-new November 2026 drum brake wheel cylinder, shoes, and springs" loading="lazy" width="1200" height="1600">
             </button>
             <figcaption>Nov 2026 brake refresh &mdash; brand-new wheel cylinders, shoes &amp; hardware</figcaption>
           </figure>
 
           <figure class="photo-card" data-category="engine">
             <button type="button" data-lightbox-group="gallery" data-lightbox-index="17">
-              <img src="/beetle/media/gallery/18-frunk-gas-tank-sender.webp" alt="Front trunk showing freshly painted matte-black gas tank and new fuel sending unit" loading="lazy" width="1200" height="1280">
+              <img src="/beetle/media/gallery/thumbs/18-frunk-gas-tank-sender.webp" data-full="/beetle/media/gallery/18-frunk-gas-tank-sender.webp" decoding="async" alt="Front trunk showing freshly painted matte-black gas tank and new fuel sending unit" loading="lazy" width="1200" height="1280">
             </button>
             <figcaption>Front trunk &mdash; freshly painted matte-black gas tank &amp; new fuel sender</figcaption>
           </figure>
 
           <figure class="photo-card" data-category="exterior">
             <button type="button" data-lightbox-group="gallery" data-lightbox-index="18">
-              <img src="/beetle/media/gallery/19-patina-fender-disclosure.webp" alt="Close-up disclosure photo of passenger front fender dark wear patina spot" loading="lazy" width="1600" height="1200">
+              <img src="/beetle/media/gallery/thumbs/19-patina-fender-disclosure.webp" data-full="/beetle/media/gallery/19-patina-fender-disclosure.webp" decoding="async" alt="Close-up disclosure photo of passenger front fender dark wear patina spot" loading="lazy" width="1600" height="1200">
             </button>
             <figcaption>Upfront disclosure &mdash; dark primer/wear patina spot on passenger front fender</figcaption>
           </figure>
 
           <figure class="photo-card" data-category="exterior">
             <button type="button" data-lightbox-group="gallery" data-lightbox-index="19">
-              <img src="/beetle/media/gallery/20-rear-wa-collector-plate.webp" alt="Rear view showing Washington Collector Vehicle plate with digits blurred for privacy" loading="lazy" width="1200" height="1600">
+              <img src="/beetle/media/gallery/thumbs/20-rear-wa-collector-plate.webp" data-full="/beetle/media/gallery/20-rear-wa-collector-plate.webp" decoding="async" alt="Rear view showing Washington Collector Vehicle plate with digits blurred for privacy" loading="lazy" width="1200" height="1600">
             </button>
             <figcaption>Registered on Washington Collector Vehicle plates (WA Classic title brand)</figcaption>
           </figure>
@@ -332,37 +338,37 @@
         <div class="receipt-grid">
           <figure class="receipt-card">
             <button type="button" data-lightbox-group="receipts" data-lightbox-index="0">
-              <img src="/beetle/media/receipts/invoice-1023-p1-wiring-alternator-heat.webp" alt="Redacted Hook's Air-Cooled Invoice 1023 Page 1 — Wiring harness, 55A alternator, heater boxes" loading="lazy" width="1050" height="1400">
+              <img src="/beetle/media/receipts/thumbs/invoice-1023-p1-wiring-alternator-heat.webp" data-full="/beetle/media/receipts/invoice-1023-p1-wiring-alternator-heat.webp" decoding="async" alt="Redacted Hook's Air-Cooled Invoice 1023 Page 1 — Wiring harness, 55A alternator, heater boxes" loading="lazy" width="1050" height="1400">
             </button>
             <figcaption>Hook&rsquo;s #1023 (p.1) &mdash; Harness, 55A Alt, Heat</figcaption>
           </figure>
           <figure class="receipt-card">
             <button type="button" data-lightbox-group="receipts" data-lightbox-index="1">
-              <img src="/beetle/media/receipts/invoice-1023-p2-totals-paid.webp" alt="Redacted Hook's Air-Cooled Invoice 1023 Page 2 — $2,750.05 Paid in full" loading="lazy" width="1050" height="1400">
+              <img src="/beetle/media/receipts/thumbs/invoice-1023-p2-totals-paid.webp" data-full="/beetle/media/receipts/invoice-1023-p2-totals-paid.webp" decoding="async" alt="Redacted Hook's Air-Cooled Invoice 1023 Page 2 — $2,750.05 Paid in full" loading="lazy" width="1050" height="1400">
             </button>
             <figcaption>Hook&rsquo;s #1023 (p.2) &mdash; $2,750.05 PAID</figcaption>
           </figure>
           <figure class="receipt-card">
             <button type="button" data-lightbox-group="receipts" data-lightbox-index="2">
-              <img src="/beetle/media/receipts/invoice-1043-p1-dual-carbs-exhaust.webp" alt="Redacted Hook's Air-Cooled Invoice 1043 Page 1 — Dual 40mm carbs, 034 distributor, muffler, stamped Paid Cash" loading="lazy" width="1050" height="1400">
+              <img src="/beetle/media/receipts/thumbs/invoice-1043-p1-dual-carbs-exhaust.webp" data-full="/beetle/media/receipts/invoice-1043-p1-dual-carbs-exhaust.webp" decoding="async" alt="Redacted Hook's Air-Cooled Invoice 1043 Page 1 — Dual 40mm carbs, 034 distributor, muffler, stamped Paid Cash" loading="lazy" width="1050" height="1400">
             </button>
             <figcaption>Hook&rsquo;s #1043 (p.1) &mdash; Dual Carbs &amp; Exhaust</figcaption>
           </figure>
           <figure class="receipt-card">
             <button type="button" data-lightbox-group="receipts" data-lightbox-index="3">
-              <img src="/beetle/media/receipts/invoice-1043-p2-wheels-tires-paid.webp" alt="Redacted Hook's Air-Cooled Invoice 1043 Page 2 — Smoothy wheels, hubcaps, 165-55-15 tires, $2,490.63 Paid" loading="lazy" width="1050" height="1400">
+              <img src="/beetle/media/receipts/thumbs/invoice-1043-p2-wheels-tires-paid.webp" data-full="/beetle/media/receipts/invoice-1043-p2-wheels-tires-paid.webp" decoding="async" alt="Redacted Hook's Air-Cooled Invoice 1043 Page 2 — Smoothy wheels, hubcaps, 165-55-15 tires, $2,490.63 Paid" loading="lazy" width="1050" height="1400">
             </button>
             <figcaption>Hook&rsquo;s #1043 (p.2) &mdash; Wheels/Tires · $2,490.63 PAID</figcaption>
           </figure>
           <figure class="receipt-card">
             <button type="button" data-lightbox-group="receipts" data-lightbox-index="4">
-              <img src="/beetle/media/receipts/invoice-1118-p1-suspension-shifter-brakes.webp" alt="Redacted Hook's Air-Cooled Invoice 1118 Page 1 — Stock spindles, torsions, shifter rebuild, front brake shoes" loading="lazy" width="1050" height="1400">
+              <img src="/beetle/media/receipts/thumbs/invoice-1118-p1-suspension-shifter-brakes.webp" data-full="/beetle/media/receipts/invoice-1118-p1-suspension-shifter-brakes.webp" decoding="async" alt="Redacted Hook's Air-Cooled Invoice 1118 Page 1 — Stock spindles, torsions, shifter rebuild, front brake shoes" loading="lazy" width="1050" height="1400">
             </button>
             <figcaption>Hook&rsquo;s #1118 (p.1) &mdash; Stock Height &amp; Shifter</figcaption>
           </figure>
           <figure class="receipt-card">
             <button type="button" data-lightbox-group="receipts" data-lightbox-index="5">
-              <img src="/beetle/media/receipts/invoice-1118-p2-totals.webp" alt="Redacted Hook's Air-Cooled Invoice 1118 Page 2 — Electrical, hood cable, $1,482.05 total" loading="lazy" width="1050" height="1400">
+              <img src="/beetle/media/receipts/thumbs/invoice-1118-p2-totals.webp" data-full="/beetle/media/receipts/invoice-1118-p2-totals.webp" decoding="async" alt="Redacted Hook's Air-Cooled Invoice 1118 Page 2 — Electrical, hood cable, $1,482.05 total" loading="lazy" width="1050" height="1400">
             </button>
             <figcaption>Hook&rsquo;s #1118 (p.2) &mdash; Hood Cable · $1,482.05</figcaption>
           </figure>
@@ -435,7 +441,7 @@
     </div>
     <div class="lightbox-stage">
       <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="Previous photo">&#8249;</button>
-      <img id="lightboxImg" src="/beetle/media/gallery/01-hero-outdoor-front34.webp" alt="Selected vehicle inspection photo">
+      <img id="lightboxImg" src="/beetle/media/gallery/thumbs/01-hero-mobile.webp" alt="Selected vehicle inspection photo">
       <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="Next photo">&#8250;</button>
     </div>
     <p class="lightbox-caption" id="lightboxCaption"></p>

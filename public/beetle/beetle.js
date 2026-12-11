@@ -17,17 +17,38 @@
     });
   });
 
-  // Collect lightbox items by group (gallery vs receipts)
+  // Click-to-play bulletproof video covers (guarantees crisp poster frame on iOS Safari)
+  document.querySelectorAll(".video-shell").forEach((shell) => {
+    const btn = shell.querySelector(".video-cover-btn");
+    if (!btn) return;
+    btn.addEventListener("click", () => {
+      const src = shell.dataset.videoSrc;
+      const poster = shell.dataset.videoPoster;
+      const video = document.createElement("video");
+      video.controls = true;
+      video.playsInline = true;
+      video.autoplay = true;
+      if (poster) video.poster = poster;
+      const source = document.createElement("source");
+      source.src = `${src}#t=0.1`;
+      source.type = "video/mp4";
+      video.appendChild(source);
+      shell.replaceChildren(video);
+      video.play().catch(() => {});
+    });
+  });
+
+  // Collect lightbox items by group (uses full-res data-full when zoomed!)
   const groups = { gallery: [], receipts: [] };
   document.querySelectorAll("#photoGrid .photo-card").forEach((card) => {
     const img = card.querySelector("img");
     const cap = card.querySelector("figcaption");
-    if (img) groups.gallery.push({ src: img.src, alt: img.alt, caption: cap ? cap.textContent : img.alt });
+    if (img) groups.gallery.push({ src: img.dataset.full || img.src, alt: img.alt, caption: cap ? cap.textContent : img.alt });
   });
   document.querySelectorAll(".receipt-card").forEach((card) => {
     const img = card.querySelector("img");
     const cap = card.querySelector("figcaption");
-    if (img) groups.receipts.push({ src: img.src, alt: img.alt, caption: cap ? cap.textContent : img.alt });
+    if (img) groups.receipts.push({ src: img.dataset.full || img.src, alt: img.alt, caption: cap ? cap.textContent : img.alt });
   });
 
   const lightbox = document.getElementById("lightbox");
