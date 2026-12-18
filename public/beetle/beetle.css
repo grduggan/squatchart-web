@@ -692,6 +692,12 @@ h2 {
   color: var(--fg) !important;
 }
 
+.cta-note a {
+  color: var(--fg);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 /* Footer */
 .footer {
   border-top: 1px solid var(--border);
